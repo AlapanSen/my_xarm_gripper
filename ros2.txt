@@ -1,0 +1,96 @@
+ROS INSTALLATION IN UBUNTU SERVER 25.04 RASPBERRY PI 4
+
+# Update system
+sudo apt update && sudo apt upgrade -y
+
+# Install required packages
+sudo apt install software-properties-common -y
+sudo add-apt-repository universe
+sudo apt update && sudo apt install curl -y
+
+# Add ROS2 GPG key
+sudo curl -sSL https://raw.githubusercontent.com/ros/rosdistro/master/ros.key -o /usr/share/keyrings/ros-archive-keyring.gpg
+
+# Add ROS2 repository
+echo "deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/ros-archive-keyring.gpg] http://packages.ros.org/ros2/ubuntu $(. /etc/os-release && echo $UBUNTU_CODENAME) main" | sudo tee /etc/apt/sources.list.d/ros2.list > /dev/null
+
+
+
+ROS INITIALISATION IN WINDOWS
+
+cd C:\pixi_ws
+pixi shell
+call C:\pixi_ws\ros2-windows\local_setup.bat
+
+ros2 pkg create --build-type ament_python my_package
+
+colcon build --packages-select robo_arm
+call install\setup.bat
+ros2 run robo_arm test.py
+
+colcon build --packages-select my_xarm_gripper
+call install/setup.bat
+ros2 run my_xarm_gripper test
+
+
+(pixi_ros2_kilted) C:\pixi_ws\my_xarm_gripper>colcon build --packages-select my_xarm_gripper
+(pixi_ros2_kilted) C:\pixi_ws\my_xarm_gripper>call install/setup.bat
+(pixi_ros2_kilted) C:\pixi_ws\my_xarm_gripper>ros2 run my_xarm_gripper xarm_arduino_comm
+
+C:\Users\dell laptop>ssh dell@192.168.0.117
+
+ ssh pi@192.168.29.126
+
+network:
+  version: 2
+  wifis:
+    wlan0:
+      optional: true
+      dhcp4: true
+      access-points:
+        "JioFiber-eesYcasen":
+          hidden: true
+          auth:
+            key-management: "psk"
+            password: "550997fecd920b484134bc6878d4a5de1754d71451c7cb4240bd857c421d29b7"
+        "cucse202":
+          auth:
+            key-management: "psk"
+            password: "cucse@202"
+        "A35":
+          auth:
+            key-management: "psk"
+            password: "alapan234"
+
+
+sudo nano /etc/netplan/50-cloud-init.yaml
+
+source ~/camera_env/bin/activate
+
+
+colcon build --packages-select my_xarm_gripper
+call install/setup.bat
+
+4 15:11:26 rospi1 motion[4122]: [0:motion] [NTC] [ALL] conf_load: Processing thread 0 - config file /etc/motion/mo>
+Aug 04 15:11:26 rospi1 motion[4122]: [0:motion] [NTC] [ALL] motion_startup: Logging to file (/var/log/motion/motion.log)
+Aug 04 15:11:26 rospi1 motion[4122]: [0:motion] [NTC] [ALL] motion_startup: Logging to file (/var/log/motion/motion.log)
+
+(camera_env) pi@rospi1:~$ sudo systemctl status motion
+○ motion.service - Motion detection video capture daemon
+     Loaded: loaded (/usr/lib/systemd/system/motion.service; enabled; preset: enabled)
+     Active: inactive (dead) since Mon 2025-08-04 15:26:46 IST; 31s ago
+   Duration: 461ms
+       Docs: man:motion(1)
+    Process: 4542 ExecStart=/usr/bin/motion (code=exited, status=0/SUCCESS)
+   Main PID: 4542 (code=exited, status=0/SUCCESS)
+        CPU: 574ms
+
+Aug 04 15:26:45 rospi1 systemd[1]: Started motion.service - Motion detection video capture daemon.
+Aug 04 15:26:45 rospi1 motion[4542]: [0:motion] [NTC] [ALL] conf_load: Processing thread 0 - config file /etc/motion/mo>
+Aug 04 15:26:45 rospi1 motion[4542]: [0:motion] [NTC] [ALL] conf_load: Processing thread 0 - config file /etc/motion/mo>
+Aug 04 15:26:45 rospi1 motion[4542]: [0:motion] [NTC] [ALL] motion_startup: Logging to file (/var/log/motion/motion.log)
+Aug 04 15:26:45 rospi1 motion[4542]: [0:motion] [NTC] [ALL] motion_startup: Logging to file (/var/log/motion/motion.log)
+Aug 04 15:26:46 rospi1 systemd[1]: motion.service: Deactivated successfully.
+lines 1-15/15 (END)client_loop: send disconnect: Connection reset
+
+pi@rospi1:~/ros2_ws$ sudo chmod 666 /dev/hidraw0

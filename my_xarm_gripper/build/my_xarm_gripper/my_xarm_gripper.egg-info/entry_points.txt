@@ -1,0 +1,6 @@
+[console_scripts]
+action_xarm = my_xarm_gripper.action_xarm:main
+sensor = my_xarm_gripper.sensor:main
+test = my_xarm_gripper.test:main
+ultrasound = my_xarm_gripper.ultrasound:main
+xarm_arduino_comm = my_xarm_gripper.xarm_arduino_comm:main

@@ -1,0 +1,33 @@
+[1.657s] Invoking command in 'C:\pixi_ws\my_xarm_gripper': PIXI_PROMPT=(pixi_ros2_kilted) PYTHONPATH=C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages;%PYTHONPATH% C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base build\my_xarm_gripper build --build-base C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build install --record C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log --single-version-externally-managed install_data
+[2.032s] C:\pixi_ws\.pixi\envs\default\Lib\site-packages\setuptools\_distutils\dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[2.032s]   warnings.warn(msg)
+[2.297s] running egg_info
+[2.344s] writing build\my_xarm_gripper\my_xarm_gripper.egg-info\PKG-INFO
+[2.344s] writing dependency_links to build\my_xarm_gripper\my_xarm_gripper.egg-info\dependency_links.txt
+[2.344s] writing entry points to build\my_xarm_gripper\my_xarm_gripper.egg-info\entry_points.txt
+[2.344s] writing requirements to build\my_xarm_gripper\my_xarm_gripper.egg-info\requires.txt
+[2.344s] writing top-level names to build\my_xarm_gripper\my_xarm_gripper.egg-info\top_level.txt
+[2.422s] reading manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+[2.422s] writing manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+[2.422s] running build
+[2.422s] running build_py
+[2.422s] copying my_xarm_gripper\sensor.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.422s] copying my_xarm_gripper\test.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.422s] copying my_xarm_gripper\__init__.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.422s] running install
+[2.422s] running install_lib
+[2.453s] copying C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper\sensor.py -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper
+[2.469s] byte-compiling C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper\sensor.py to sensor.cpython-312.pyc
+[2.469s] running install_data
+[2.469s] copying resource\my_xarm_gripper -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\ament_index\resource_index\packages
+[2.469s] copying package.xml -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\my_xarm_gripper
+[2.469s] running install_egg_info
+[2.500s] removing 'C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper-0.0.0-py3.12.egg-info' (and everything under it)
+[2.516s] Copying build\my_xarm_gripper\my_xarm_gripper.egg-info to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper-0.0.0-py3.12.egg-info
+[2.532s] running install_scripts
+[2.610s] Installing sensor-script.py script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[2.610s] Installing sensor.exe script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[2.610s] Installing test-script.py script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[2.610s] Installing test.exe script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[2.610s] writing list of installed files to 'C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log'
+[2.641s] Invoked command in 'C:\pixi_ws\my_xarm_gripper' returned '0': PIXI_PROMPT=(pixi_ros2_kilted) PYTHONPATH=C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages;%PYTHONPATH% C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base build\my_xarm_gripper build --build-base C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build install --record C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log --single-version-externally-managed install_data

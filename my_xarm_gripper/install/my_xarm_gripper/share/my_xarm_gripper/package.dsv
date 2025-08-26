@@ -1,0 +1,8 @@
+source;ros_domain_id.txt
+source;share\my_xarm_gripper\hook\pythonpath.ps1
+source;share\my_xarm_gripper\hook\pythonpath.bat
+source;share\my_xarm_gripper\hook\pythonpath.dsv
+source;ros_domain_id.txt
+source;share\my_xarm_gripper\hook\ament_prefix_path.ps1
+source;share\my_xarm_gripper\hook\ament_prefix_path.bat
+source;share\my_xarm_gripper\hook\ament_prefix_path.dsv

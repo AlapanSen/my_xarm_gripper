@@ -1,0 +1,42 @@
+[2.015s] Invoking command in 'C:\pixi_ws\my_xarm_gripper': PIXI_PROMPT=(pixi_ros2_kilted) PYTHONPATH=C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages;%PYTHONPATH% C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base build\my_xarm_gripper build --build-base C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build install --record C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log --single-version-externally-managed install_data
+[2.437s] C:\pixi_ws\.pixi\envs\default\Lib\site-packages\setuptools\_distutils\dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[2.437s]   warnings.warn(msg)
+[2.750s] running egg_info
+[2.797s] writing build\my_xarm_gripper\my_xarm_gripper.egg-info\PKG-INFO
+[2.797s] writing dependency_links to build\my_xarm_gripper\my_xarm_gripper.egg-info\dependency_links.txt
+[2.797s] writing entry points to build\my_xarm_gripper\my_xarm_gripper.egg-info\entry_points.txt
+[2.797s] writing requirements to build\my_xarm_gripper\my_xarm_gripper.egg-info\requires.txt
+[2.797s] writing top-level names to build\my_xarm_gripper\my_xarm_gripper.egg-info\top_level.txt
+[2.875s] reading manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+[2.875s] writing manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+[2.875s] running build
+[2.875s] running build_py
+[2.890s] copying my_xarm_gripper\action_xarm.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.890s] copying my_xarm_gripper\sensor.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.890s] copying my_xarm_gripper\test.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.890s] copying my_xarm_gripper\ultrasound.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.890s] copying my_xarm_gripper\xarm_arduino_comm.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.890s] copying my_xarm_gripper\__init__.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.890s] running install
+[2.890s] running install_lib
+[2.937s] copying C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper\action_xarm.py -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper
+[2.953s] byte-compiling C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper\action_xarm.py to action_xarm.cpython-312.pyc
+[2.969s] running install_data
+[2.969s] copying resource\my_xarm_gripper -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\ament_index\resource_index\packages
+[2.969s] copying package.xml -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\my_xarm_gripper
+[2.969s] running install_egg_info
+[3.015s] removing 'C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper-0.0.0-py3.12.egg-info' (and everything under it)
+[3.015s] Copying build\my_xarm_gripper\my_xarm_gripper.egg-info to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper-0.0.0-py3.12.egg-info
+[3.047s] running install_scripts
+[3.156s] Installing action_xarm-script.py script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.172s] Installing action_xarm.exe script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.172s] Installing sensor-script.py script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.187s] Installing sensor.exe script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.187s] Installing test-script.py script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.187s] Installing test.exe script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.187s] Installing ultrasound-script.py script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.187s] Installing ultrasound.exe script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.187s] Installing xarm_arduino_comm-script.py script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.187s] Installing xarm_arduino_comm.exe script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.187s] writing list of installed files to 'C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log'
+[3.250s] Invoked command in 'C:\pixi_ws\my_xarm_gripper' returned '0': PIXI_PROMPT=(pixi_ros2_kilted) PYTHONPATH=C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages;%PYTHONPATH% C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base build\my_xarm_gripper build --build-base C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build install --record C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log --single-version-externally-managed install_data

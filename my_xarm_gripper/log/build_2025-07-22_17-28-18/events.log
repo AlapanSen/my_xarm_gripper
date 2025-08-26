@@ -1,0 +1,77 @@
+[0.000000] (-) TimerEvent: {}
+[0.000000] (my_xarm_gripper) JobQueued: {'identifier': 'my_xarm_gripper', 'dependencies': OrderedDict()}
+[0.000000] (my_xarm_gripper) JobStarted: {'identifier': 'my_xarm_gripper'}
+[0.109000] (-) TimerEvent: {}
+[0.219000] (-) TimerEvent: {}
+[0.328000] (-) TimerEvent: {}
+[0.437000] (-) TimerEvent: {}
+[0.547000] (-) TimerEvent: {}
+[0.656000] (-) TimerEvent: {}
+[0.765000] (-) TimerEvent: {}
+[0.875000] (-) TimerEvent: {}
+[0.984000] (-) TimerEvent: {}
+[1.109000] (-) TimerEvent: {}
+[1.219000] (-) TimerEvent: {}
+[1.328000] (-) TimerEvent: {}
+[1.437000] (-) TimerEvent: {}
+[1.547000] (-) TimerEvent: {}
+[1.656000] (-) TimerEvent: {}
+[1.765000] (-) TimerEvent: {}
+[1.875000] (-) TimerEvent: {}
+[1.984000] (-) TimerEvent: {}
+[2.015000] (my_xarm_gripper) Command: {'cmd': ['C:\\pixi_ws\\.pixi\\envs\\default\\python.exe', '-W', 'ignore:setup.py install is deprecated', 'setup.py', 'egg_info', '--egg-base', 'build\\my_xarm_gripper', 'build', '--build-base', 'C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\build', 'install', '--record', 'C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\install.log', '--single-version-externally-managed', 'install_data'], 'cwd': 'C:\\pixi_ws\\my_xarm_gripper', 'env': {'ALLUSERSPROFILE': 'C:\\ProgramData', 'AMENT_PREFIX_PATH': 'C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper;C:\\pixi_ws\\ros2-windows', 'APPDATA': 'C:\\Users\\dell laptop\\AppData\\Roaming', 'asl.log': 'Destination=file', 'ChocolateyInstall': 'C:\\ProgramData\\chocolatey', 'ChocolateyLastPathUpdate': '133272720030459850', 'CMAKE_PREFIX_PATH': 'C:\\pixi_ws\\ros2-windows\\opt/gz_math_vendor;C:\\pixi_ws\\ros2-windows\\opt/gz_utils_vendor;C:\\pixi_ws\\ros2-windows\\opt/gz_cmake_vendor;C:\\pixi_ws\\ros2-windows', 'COLCON': '1', 'COLCON_PREFIX_PATH': 'C:\\pixi_ws\\my_xarm_gripper\\install\\;C:\\pixi_ws\\ros2-windows\\', 'CommonProgramFiles': 'C:\\Program Files\\Common Files', 'CommonProgramFiles(x86)': 'C:\\Program Files (x86)\\Common Files', 'CommonProgramW6432': 'C:\\Program Files\\Common Files', 'COMPUTERNAME': 'DESKTOP-8D3R26V', 'ComSpec': 'C:\\WINDOWS\\system32\\cmd.exe', 'CONDA_DEFAULT_ENV': 'pixi_ros2_kilted', 'CONDA_PREFIX': 'C:\\pixi_ws\\.pixi\\envs\\default', 'DriverData': 'C:\\Windows\\System32\\Drivers\\DriverData', 'HOMEDRIVE': 'C:', 'HOMEPATH': '\\Users\\dell laptop', 'IGCCSVC_DB': 'AQAAANCMnd8BFdERjHoAwE/Cl+sBAAAA4GpfN1N1R0yGZ2JJdGjIbwQAAAACAAAAAAAQZgAAAAEAACAAAAASwisx+BCB0xlZ4fXRbdG2ZoL+IoXMGrWHopBKWpQ/qgAAAAAOgAAAAAIAACAAAAATx2TAw6H3PzDUzDlNgpOCxeD8SRMhl8LUIMCDfzTh8mAAAACfowpzxnfEBsiqNnW425OA4pv6nSS+Ejta9Sn0ZaPUG5qEUsoankjLHbuyAVpsX0sr3RLz904IIN698C1UIn66ROg3mDeIrhvW8YCZMZVAmHdtonQLpULphI4UpRQ4cp1AAAAAHJOEp0NiFBPJX/R+htgulxP1Doe1ZAM6VqERaCI0QYx54Aj9avpq7DEPUyR0Ozv8Kg1zBEZe1kLN3aMfCoCmQg==', 'JAVA_HOME': 'C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.6.7-hotspot\\', 'LOCALAPPDATA': 'C:\\Users\\dell laptop\\AppData\\Local', 'LOGONSERVER': '\\\\DESKTOP-8D3R26V', 'NUMBER_OF_PROCESSORS': '4', 'OLLAMA_HOST': '0.0.0.0:8080', 'OneDrive': 'C:\\Users\\dell laptop\\OneDrive', 'OS': 'Windows_NT', 'Path': 'C:\\pixi_ws\\ros2-windows\\opt/zenoh_cpp_vendor/lib;C:\\pixi_ws\\ros2-windows\\opt/zenoh_cpp_vendor/bin;C:\\pixi_ws\\ros2-windows\\opt/gz_math_vendor/lib;C:\\pixi_ws\\ros2-windows\\opt/gz_math_vendor/bin;C:\\pixi_ws\\ros2-windows\\opt/gz_utils_vendor/lib;C:\\pixi_ws\\ros2-windows\\opt/gz_utils_vendor/bin;C:\\pixi_ws\\ros2-windows\\opt/rviz_ogre_vendor/lib;C:\\pixi_ws\\ros2-windows\\opt/rviz_ogre_vendor/bin;C:\\pixi_ws\\ros2-windows\\opt/mimick_vendor/lib;C:\\pixi_ws\\ros2-windows\\opt/gz_cmake_vendor/lib;C:\\pixi_ws\\ros2-windows\\opt/gz_cmake_vendor/bin;C:\\pixi_ws\\ros2-windows\\Scripts;C:\\pixi_ws\\ros2-windows\\bin;C:\\pixi_ws\\.pixi\\envs\\default;C:\\pixi_ws\\.pixi\\envs\\default\\Library/mingw-w64/bin;C:\\pixi_ws\\.pixi\\envs\\default\\Library/usr/bin;C:\\pixi_ws\\.pixi\\envs\\default\\Library/bin;C:\\pixi_ws\\.pixi\\envs\\default\\Scripts;C:\\pixi_ws\\.pixi\\envs\\default\\bin;C:\\Program Files\\Eclipse Adoptium\\jdk-21.0.6.7-hotspot\\bin;C:\\Program Files\\Common Files\\Oracle\\Java\\javapath;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\dotnet\\;C:\\MinGW\\bin;C:\\ProgramData\\chocolatey\\bin;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Program Files\\nodejs\\;C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\160\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files\\Microsoft SQL Server\\160\\DTS\\Binn\\;C:\\Program Files\\MySQL\\MySQL Server 8.0\\bin;C:\\Program Files\\Git\\cmd;C:\\Users\\dell laptop\\Downloads\\apache-maven-3.9.9-bin\\apache-maven-3.9.9\\bin;C:\\Program Files\\playit_gg\\bin\\;C:\\Users\\dell laptop\\AppData\\Local\\Programs\\Python\\Python313\\Scripts\\;C:\\Users\\dell laptop\\AppData\\Local\\Programs\\Python\\Python313\\;C:\\Users\\dell laptop\\.pixi\\bin;C:\\Program Files\\MySQL\\MySQL Shell 8.0\\bin\\;C:\\Users\\dell laptop\\AppData\\Local\\Programs\\Python\\Python312\\Scripts\\;C:\\Users\\dell laptop\\AppData\\Local\\Programs\\Python\\Python312\\;C:\\Users\\dell laptop\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\dell laptop\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Users\\dell laptop\\AppData\\Local\\spicetify;C:\\Users\\dell laptop\\AppData\\Local\\GitHubDesktop\\bin;C:\\Users\\dell laptop\\AppData\\Local\\JetBrains\\Toolbox\\scripts;C:\\Users\\dell laptop\\AppData\\Roaming\\npm;C:\\Users\\dell laptop\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\dell laptop\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\dell laptop\\Downloads\\maven-mvnd-1.0.2-windows-amd64\\maven-mvnd-1.0.2-windows-amd64\\bin;C:\\Users\\dell laptop\\AppData\\Local\\Programs\\Ollama;C:\\flutter\\bin;', 'PATHEXT': '.COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC', 'PIXI_ENVIRONMENT_NAME': 'default', 'PIXI_ENVIRONMENT_PLATFORMS': 'win-64', 'PIXI_EXE': 'C:\\Users\\dell laptop\\.pixi\\bin\\pixi.exe', 'PIXI_IN_SHELL': '1', 'PIXI_PROJECT_MANIFEST': 'C:\\pixi_ws\\pixi.toml', 'PIXI_PROJECT_NAME': 'pixi_ros2_kilted', 'PIXI_PROJECT_ROOT': 'C:\\pixi_ws', 'PIXI_PROJECT_VERSION': '0.1.0', 'PIXI_PROMPT': '(pixi_ros2_kilted)', 'PKG_CONFIG_PATH': 'C:\\pixi_ws\\ros2-windows\\lib\\pkgconfig', 'PROCESSOR_ARCHITECTURE': 'AMD64', 'PROCESSOR_IDENTIFIER': 'Intel64 Family 6 Model 140 Stepping 1, GenuineIntel', 'PROCESSOR_LEVEL': '6', 'PROCESSOR_REVISION': '8c01', 'ProgramData': 'C:\\ProgramData', 'ProgramFiles': 'C:\\Program Files', 'ProgramFiles(x86)': 'C:\\Program Files (x86)', 'ProgramW6432': 'C:\\Program Files', 'PROMPT': '(pixi_ros2_kilted) $P$G', 'PSModulePath': 'C:\\Program Files\\WindowsPowerShell\\Modules;C:\\WINDOWS\\system32\\WindowsPowerShell\\v1.0\\Modules;C:\\Program Files (x86)\\Microsoft SQL Server\\160\\Tools\\PowerShell\\Modules\\', 'PT8HOME': 'C:\\Program Files\\Cisco Packet Tracer 8.2.2', 'PUBLIC': 'C:\\Users\\Public', 'PYTHONPATH': 'C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\prefix_override;C:\\pixi_ws\\.pixi\\envs\\default\\Lib\\site-packages\\colcon_core\\task\\python\\colcon_distutils_commands;C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\Lib\\site-packages;C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\Lib\\site-packages;C:\\pixi_ws\\ros2-windows\\Lib\\site-packages', 'QT_QPA_PLATFORM_PLUGIN_PATH': 'C:\\pixi_ws\\.pixi\\envs\\default\\Library\\plugins\\platforms', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'ROS_DISTRO': 'kilted', 'ROS_PYTHON_VERSION': '3', 'ROS_VERSION': '2', 'SESSIONNAME': 'Console', 'SSL_CERT_DIR': 'C:\\pixi_ws\\.pixi\\envs\\default\\Library\\ssl\\certs', 'SSL_CERT_FILE': 'C:\\pixi_ws\\.pixi\\envs\\default\\Library\\ssl\\cacert.pem', 'SystemDrive': 'C:', 'SystemRoot': 'C:\\WINDOWS', 'TEMP': 'C:\\Users\\dell laptop\\AppData\\Local\\Temp', 'TMP': 'C:\\Users\\dell laptop\\AppData\\Local\\Temp', 'USERDOMAIN': 'DESKTOP-8D3R26V', 'USERDOMAIN_ROAMINGPROFILE': 'DESKTOP-8D3R26V', 'USERNAME': 'dell laptop', 'USERPROFILE': 'C:\\Users\\dell laptop', 'VBOX_MSI_INSTALL_PATH': 'C:\\Program Files\\Oracle\\VirtualBox\\', 'windir': 'C:\\WINDOWS', 'WSLENV': 'WT_SESSION:WT_PROFILE_ID:', 'WT_PROFILE_ID': '{0caa0dad-35be-5f56-a8ff-afceeeaa6101}', 'WT_SESSION': 'b2e89633-6b89-44ab-b761-6d2fed1d27a1', 'XML_CATALOG_FILES': 'file:///C:/pixi_ws/.pixi/envs/default/etc/xml/catalog', 'ZES_ENABLE_SYSMAN': '1', '__CONDA_OPENSSL_CERT_DIR_SET': '1', '__CONDA_OPENSSL_CERT_FILE_SET': '1'}, 'shell': False}
+[2.094000] (-) TimerEvent: {}
+[2.203000] (-) TimerEvent: {}
+[2.312000] (-) TimerEvent: {}
+[2.422000] (-) TimerEvent: {}
+[2.437000] (my_xarm_gripper) StderrLine: {'line': b"C:\\pixi_ws\\.pixi\\envs\\default\\Lib\\site-packages\\setuptools\\_distutils\\dist.py:289: UserWarning: Unknown distribution option: 'tests_require'\r\n"}
+[2.437000] (my_xarm_gripper) StderrLine: {'line': b'  warnings.warn(msg)\r\n'}
+[2.531000] (-) TimerEvent: {}
+[2.640000] (-) TimerEvent: {}
+[2.750000] (my_xarm_gripper) StdoutLine: {'line': b'running egg_info\r\n'}
+[2.750000] (-) TimerEvent: {}
+[2.797000] (my_xarm_gripper) StdoutLine: {'line': b'writing build\\my_xarm_gripper\\my_xarm_gripper.egg-info\\PKG-INFO\r\n'}
+[2.797000] (my_xarm_gripper) StdoutLine: {'line': b'writing dependency_links to build\\my_xarm_gripper\\my_xarm_gripper.egg-info\\dependency_links.txt\r\n'}
+[2.797000] (my_xarm_gripper) StdoutLine: {'line': b'writing entry points to build\\my_xarm_gripper\\my_xarm_gripper.egg-info\\entry_points.txt\r\n'}
+[2.797000] (my_xarm_gripper) StdoutLine: {'line': b'writing requirements to build\\my_xarm_gripper\\my_xarm_gripper.egg-info\\requires.txt\r\n'}
+[2.797000] (my_xarm_gripper) StdoutLine: {'line': b'writing top-level names to build\\my_xarm_gripper\\my_xarm_gripper.egg-info\\top_level.txt\r\n'}
+[2.859000] (-) TimerEvent: {}
+[2.875000] (my_xarm_gripper) StdoutLine: {'line': b"reading manifest file 'build\\my_xarm_gripper\\my_xarm_gripper.egg-info\\SOURCES.txt'\r\n"}
+[2.875000] (my_xarm_gripper) StdoutLine: {'line': b"writing manifest file 'build\\my_xarm_gripper\\my_xarm_gripper.egg-info\\SOURCES.txt'\r\n"}
+[2.875000] (my_xarm_gripper) StdoutLine: {'line': b'running build\r\n'}
+[2.875000] (my_xarm_gripper) StdoutLine: {'line': b'running build_py\r\n'}
+[2.875000] (my_xarm_gripper) StdoutLine: {'line': b'copying my_xarm_gripper\\action_xarm.py -> C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\build\\lib\\my_xarm_gripper\r\n'}
+[2.890000] (my_xarm_gripper) StdoutLine: {'line': b'copying my_xarm_gripper\\sensor.py -> C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\build\\lib\\my_xarm_gripper\r\n'}
+[2.890000] (my_xarm_gripper) StdoutLine: {'line': b'copying my_xarm_gripper\\test.py -> C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\build\\lib\\my_xarm_gripper\r\n'}
+[2.890000] (my_xarm_gripper) StdoutLine: {'line': b'copying my_xarm_gripper\\ultrasound.py -> C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\build\\lib\\my_xarm_gripper\r\n'}
+[2.890000] (my_xarm_gripper) StdoutLine: {'line': b'copying my_xarm_gripper\\xarm_arduino_comm.py -> C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\build\\lib\\my_xarm_gripper\r\n'}
+[2.890000] (my_xarm_gripper) StdoutLine: {'line': b'copying my_xarm_gripper\\__init__.py -> C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\build\\lib\\my_xarm_gripper\r\n'}
+[2.890000] (my_xarm_gripper) StdoutLine: {'line': b'running install\r\n'}
+[2.890000] (my_xarm_gripper) StdoutLine: {'line': b'running install_lib\r\n'}
+[2.937000] (my_xarm_gripper) StdoutLine: {'line': b'copying C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\build\\lib\\my_xarm_gripper\\action_xarm.py -> C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\Lib\\site-packages\\my_xarm_gripper\r\n'}
+[2.953000] (my_xarm_gripper) StdoutLine: {'line': b'byte-compiling C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\Lib\\site-packages\\my_xarm_gripper\\action_xarm.py to action_xarm.cpython-312.pyc\r\n'}
+[2.969000] (my_xarm_gripper) StdoutLine: {'line': b'running install_data\r\n'}
+[2.969000] (-) TimerEvent: {}
+[2.969000] (my_xarm_gripper) StdoutLine: {'line': b'copying resource\\my_xarm_gripper -> C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\share\\ament_index\\resource_index\\packages\r\n'}
+[2.969000] (my_xarm_gripper) StdoutLine: {'line': b'copying package.xml -> C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\share\\my_xarm_gripper\r\n'}
+[2.969000] (my_xarm_gripper) StdoutLine: {'line': b'running install_egg_info\r\n'}
+[3.015000] (my_xarm_gripper) StdoutLine: {'line': b"removing 'C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\Lib\\site-packages\\my_xarm_gripper-0.0.0-py3.12.egg-info' (and everything under it)\r\n"}
+[3.015000] (my_xarm_gripper) StdoutLine: {'line': b'Copying build\\my_xarm_gripper\\my_xarm_gripper.egg-info to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\Lib\\site-packages\\my_xarm_gripper-0.0.0-py3.12.egg-info\r\n'}
+[3.047000] (my_xarm_gripper) StdoutLine: {'line': b'running install_scripts\r\n'}
+[3.094000] (-) TimerEvent: {}
+[3.156000] (my_xarm_gripper) StdoutLine: {'line': b'Installing action_xarm-script.py script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.172000] (my_xarm_gripper) StdoutLine: {'line': b'Installing action_xarm.exe script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.172000] (my_xarm_gripper) StdoutLine: {'line': b'Installing sensor-script.py script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.187000] (my_xarm_gripper) StdoutLine: {'line': b'Installing sensor.exe script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.187000] (my_xarm_gripper) StdoutLine: {'line': b'Installing test-script.py script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.187000] (my_xarm_gripper) StdoutLine: {'line': b'Installing test.exe script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.187000] (my_xarm_gripper) StdoutLine: {'line': b'Installing ultrasound-script.py script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.187000] (my_xarm_gripper) StdoutLine: {'line': b'Installing ultrasound.exe script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.187000] (my_xarm_gripper) StdoutLine: {'line': b'Installing xarm_arduino_comm-script.py script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.187000] (my_xarm_gripper) StdoutLine: {'line': b'Installing xarm_arduino_comm.exe script to C:\\pixi_ws\\my_xarm_gripper\\install\\my_xarm_gripper\\lib\\my_xarm_gripper\r\n'}
+[3.187000] (my_xarm_gripper) StdoutLine: {'line': b"writing list of installed files to 'C:\\pixi_ws\\my_xarm_gripper\\build\\my_xarm_gripper\\install.log'\r\n"}
+[3.203000] (-) TimerEvent: {}
+[3.234000] (my_xarm_gripper) CommandEnded: {'returncode': 0}
+[3.312000] (-) TimerEvent: {}
+[3.312000] (my_xarm_gripper) JobEnded: {'identifier': 'my_xarm_gripper', 'rc': 0}
+[3.312000] (-) EventReactorShutdown: {}

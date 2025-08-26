@@ -1,0 +1,32 @@
+running egg_info
+creating build\my_xarm_gripper\my_xarm_gripper.egg-info
+writing build\my_xarm_gripper\my_xarm_gripper.egg-info\PKG-INFO
+writing dependency_links to build\my_xarm_gripper\my_xarm_gripper.egg-info\dependency_links.txt
+writing entry points to build\my_xarm_gripper\my_xarm_gripper.egg-info\entry_points.txt
+writing requirements to build\my_xarm_gripper\my_xarm_gripper.egg-info\requires.txt
+writing top-level names to build\my_xarm_gripper\my_xarm_gripper.egg-info\top_level.txt
+writing manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+reading manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+writing manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+running build
+running build_py
+creating C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+copying my_xarm_gripper\test.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+copying my_xarm_gripper\__init__.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+running install
+running install_lib
+creating C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper
+copying C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper\test.py -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper
+copying C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper\__init__.py -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper
+byte-compiling C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper\test.py to test.cpython-312.pyc
+byte-compiling C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper\__init__.py to __init__.cpython-312.pyc
+running install_data
+creating C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\ament_index\resource_index\packages
+copying resource\my_xarm_gripper -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\ament_index\resource_index\packages
+copying package.xml -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\my_xarm_gripper
+running install_egg_info
+Copying build\my_xarm_gripper\my_xarm_gripper.egg-info to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper-0.0.0-py3.12.egg-info
+running install_scripts
+Installing test-script.py script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+Installing test.exe script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+writing list of installed files to 'C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log'

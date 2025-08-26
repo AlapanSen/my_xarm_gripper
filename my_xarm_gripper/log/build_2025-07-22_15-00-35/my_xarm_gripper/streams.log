@@ -1,0 +1,36 @@
+[2.140s] Invoking command in 'C:\pixi_ws\my_xarm_gripper': PIXI_PROMPT=(pixi_ros2_kilted) PYTHONPATH=C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages;%PYTHONPATH% C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base build\my_xarm_gripper build --build-base C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build install --record C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log --single-version-externally-managed install_data
+[2.468s] C:\pixi_ws\.pixi\envs\default\Lib\site-packages\setuptools\_distutils\dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[2.468s]   warnings.warn(msg)
+[2.718s] running egg_info
+[2.765s] creating build\my_xarm_gripper\my_xarm_gripper.egg-info
+[2.765s] writing build\my_xarm_gripper\my_xarm_gripper.egg-info\PKG-INFO
+[2.765s] writing dependency_links to build\my_xarm_gripper\my_xarm_gripper.egg-info\dependency_links.txt
+[2.765s] writing entry points to build\my_xarm_gripper\my_xarm_gripper.egg-info\entry_points.txt
+[2.765s] writing requirements to build\my_xarm_gripper\my_xarm_gripper.egg-info\requires.txt
+[2.765s] writing top-level names to build\my_xarm_gripper\my_xarm_gripper.egg-info\top_level.txt
+[2.765s] writing manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+[2.859s] reading manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+[2.859s] writing manifest file 'build\my_xarm_gripper\my_xarm_gripper.egg-info\SOURCES.txt'
+[2.859s] running build
+[2.859s] running build_py
+[2.859s] creating C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.859s] copying my_xarm_gripper\test.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.859s] copying my_xarm_gripper\__init__.py -> C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper
+[2.875s] running install
+[2.875s] running install_lib
+[2.906s] creating C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper
+[2.906s] copying C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper\test.py -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper
+[2.921s] copying C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build\lib\my_xarm_gripper\__init__.py -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper
+[2.921s] byte-compiling C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper\test.py to test.cpython-312.pyc
+[2.921s] byte-compiling C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper\__init__.py to __init__.cpython-312.pyc
+[2.921s] running install_data
+[2.921s] creating C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\ament_index\resource_index\packages
+[2.921s] copying resource\my_xarm_gripper -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\ament_index\resource_index\packages
+[2.921s] copying package.xml -> C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\share\my_xarm_gripper
+[2.921s] running install_egg_info
+[2.968s] Copying build\my_xarm_gripper\my_xarm_gripper.egg-info to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages\my_xarm_gripper-0.0.0-py3.12.egg-info
+[3.000s] running install_scripts
+[3.078s] Installing test-script.py script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.125s] Installing test.exe script to C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\lib\my_xarm_gripper
+[3.125s] writing list of installed files to 'C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log'
+[3.171s] Invoked command in 'C:\pixi_ws\my_xarm_gripper' returned '0': PIXI_PROMPT=(pixi_ros2_kilted) PYTHONPATH=C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\pixi_ws\my_xarm_gripper\install\my_xarm_gripper\Lib\site-packages;%PYTHONPATH% C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base build\my_xarm_gripper build --build-base C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\build install --record C:\pixi_ws\my_xarm_gripper\build\my_xarm_gripper\install.log --single-version-externally-managed install_data
